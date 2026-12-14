@@ -52,7 +52,7 @@ a{color:inherit}
 
 /* nav */
 nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+nav .wrap{display:flex;align-items:center;justify-content:flex-end;height:60px;gap:12px}
 .logo{font-family:var(--serif);font-style:italic;font-size:1.25rem;text-decoration:none;color:var(--accent)}
 .links{display:flex;gap:22px;align-items:center}
 .links a{text-decoration:none;font-size:.9rem;color:var(--muted);transition:color .2s}
@@ -204,7 +204,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
 <nav>
   <div class="wrap">
-    <a href="#" class="logo">Pablo.</a>
     <div class="links">
       <a href="#about" class="hide-sm" data-i18n="nav_about">About</a>
       <a href="#projects" data-i18n="nav_projects">Projects</a>
